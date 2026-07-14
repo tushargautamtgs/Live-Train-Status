@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+train-api:
+  base-url: https://indian-railway-irctc.p.rapidapi.com/api/trains/v1/train/status
+  host: indian-railway-irctc.p.rapidapi.com
+  # Never hardcode the key here. Set it as an environment variable before running:
+  #   export RAPIDAPI_KEY=your-key-here
+  key: 71fe0e4054mshc197b20590b51e0p1a136djsnffd0e549787e
